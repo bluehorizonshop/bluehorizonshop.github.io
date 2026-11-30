@@ -375,15 +375,6 @@ const productos = [
         categoria: "mamelucos"
     },
     {
-        id: 41,
-        nombre: "Mameluco de pollito con capucha (Carter's)",
-        descripcion: "¡El favorito de la guardería! Disfraz/mameluco de pollito con capucha. Se abre con cremallera y es ideal para bebés recién nacidos (Newborn). ¡La marca Carter's garantiza calidad y suavidad!",
-        precio: "500 cup",
-        foto: "mameluco-pollito.jpg",
-        tieneFoto: true,
-        categoria: "mamelucos"
-    },
-    {
         id: 42,
         nombre: "Mameluco de oso verde",
         descripcion: "🐻 Aventura en el bosque. Mameluco de manga larga color verde militar con un tierno diseño de oso. Tiene unas orejitas y unas mangas de color gris súper suaves. El diseño dice 'SAVE OUR TREES PLEASE!'. ¡Calientito y muy original!",
@@ -496,29 +487,11 @@ const productos = [
     // FILTRO: GORROS Y MEDIAS (Gorros, Calcetines, Manoplas)
     // ============================================
     {
-        id: 54,
-        nombre: "Lote de 11 pares de calcetines",
-        descripcion: "🧦 ¡Paquete de calcetines! Lote de calcetines para bebé en perfecto estado. Incluye diseños de rayas, animalitos, estrellas y colores sólidos (azul, crema, gris y naranja). ¡Un básico que nunca sobra! Se venden juntos.",
-        precio: "1000 cup",
-        foto: "lote-11-calcetines.jpg",
-        tieneFoto: true,
-        categoria: "gorros"
-    },
-    {
         id: 55,
         nombre: "Lote de 7 calcetines variados",
         descripcion: "🧦 ¡Todo el mes con calcetines! Lote de 8 pares de calcetines con muchísimos diseños: coches, dinosaurios, rayas, color rojo sólido, animalitos tiernos y más. Todos en excelente estado, súper suaves y elásticos para no marcar el pie del bebé.",
         precio: "800 cup",
         foto: "lote-7-calcetines.jpg",
-        tieneFoto: true,
-        categoria: "gorros"
-    },
-    {
-        id: 56,
-        nombre: "Lote de 10 calcetines variados",
-        descripcion: "🎁 Lote Súper Pack de calcetines. 10 pares de calcetines con diseños súper llamativos: ranitas verdes, estrellas rojas, ositos, rayas, mariposas, un lindo panda y más. Todos en buen estado, perfectos para tener siempre de reserva.",
-        precio: "1000 cup",
-        foto: "lote-10-calcetines.jpg",
         tieneFoto: true,
         categoria: "gorros"
     },
@@ -697,46 +670,10 @@ const productos = [
     //    tieneFoto: true,
     //    categoria: ""
     //},
-    {
-        id: 76,
-        nombre: "Lote de 4 pares de zapatitos y escarpines",
-        descripcion: "👟 ¡Piezas llenas de ternura! Lote de 4 pares de zapatitos y escarpines para bebé. Incluye unos calientitos azules de oso con peluche, unos blancos de gatito/conejo súper suaves, unos blancos de tejido con flores y unos calcetín-tejido azul claro. ¡Perfectos para proteger los piececitos con mucho estilo!",
-        precio: "600 cup",
-        foto: "lote-zapatitos-bebe.jpg",
-        tieneFoto: true,
-        categoria: "calzado"
-    },
 
     // ============================================
     // FILTRO: ACCESORIOS (Biberones, Baberos, Toallas, Chupetes, Sets)
     // ============================================
-    {
-        id: 77,
-        nombre: "Pack de 3 biberones Disney Mickey Mouse",
-        descripcion: "🍼 ¡Nuevos en paquete! Pack original de 3 biberones de 9oz de Disney Baby con estampados de Mickey Mouse. Vienen sellados de fábrica, con tapas de colores (celeste y blanco). Libres de BPA, perfectos para regalar o para tener de repuesto.",
-        precio: "3000 cup",
-        foto: "pack-biberones-disney.jpg",
-        tieneFoto: true,
-        categoria: "accesorios"
-    },
-    {
-        id: 78,
-        nombre: "Lote de 3 biberones Dr. Brown's",
-        descripcion: "🍼 ¡La marca favorita de los papás! Lote de 3 biberones Dr. Brown's con sistema anticólicos. Incluye dos biberones grandes y uno pequeño, nuevos. ¡Calidad garantizada para la alimentación del bebé!",
-        precio: "4000 cup",
-        foto: "lote-dr-browns.jpg",
-        tieneFoto: true,
-        categoria: "accesorios"
-    },
-    {
-        id: 79,
-        nombre: "Lote de 2 biberones",
-        descripcion: "🍼 Lote de biberones súper prácticos. Incluye un biberón pequeño (5 oz) de la marca Little Steps con dibujos de nubes y arcoíris nuevo, y otro biberón de color verde azulado translúcido en excelente estado, resistente.",
-        precio: "800 cup",
-        foto: "lote-biberones.jpg",
-        tieneFoto: true,
-        categoria: "accesorios"
-    },
     {
         id: 80,
         nombre: "Lote de 3 baberos (Dinosaurio, Rayas y Carita)",
@@ -779,15 +716,6 @@ const productos = [
         descripcion: "👶 Trío de baberos súper prácticos. Incluye: 1) Azul con ribete amarillo y un tierno caracol bordado. 2) Azul marino con estrellas blancas. 3) Blanco con estampado de nubes y lunas de la marca Calvin Klein. Todos de algodón suave, absorbentes y con cierre de botón o velcro.",
         precio: "300 cup",
         foto: "lote-3-baberos.jpg",
-        tieneFoto: true,
-        categoria: "accesorios"
-    },
-    {
-        id: 85,
-        nombre: "Chupetes en blister (Cohete y Panda)",
-        descripcion: "🚀 Set de 2 piezas de la marca Munchkin para bebés. Incluye un chupete de anillo con un cohete espacial en el centro y otro con forma de lazo y un panda. Vienen en su empaque original, libres de BPA. ¡Listos para regalar!",
-        precio: "500 cup",
-        foto: "set-mordedores.jpg",
         tieneFoto: true,
         categoria: "accesorios"
     },
@@ -835,16 +763,6 @@ const productos = [
     //    foto: "",
     //    tieneFoto: true,
     //    categoria: ""
-    //},
-    {
-        id: 91,
-        nombre: "Paquete de 2 chupetes de silicón (Babyking)",
-        descripcion: "👶 ¡Nuevos en su empaque! Paquete de 2 chupetes de silicón de la marca Babyking. Son de color azul claro, con tetina de silicón suave, para bebés de 0+ meses. Libres de BPA, sellados de fábrica. ¡Un básico que nunca debe faltar!",
-        precio: "600 cup",
-        foto: "pack-chupetes.jpg",
-        tieneFoto: true,
-        categoria: "accesorios"
-    },
     //{
     //    id: 92,
     //    nombre: "",
