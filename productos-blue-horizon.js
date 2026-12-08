@@ -101,15 +101,6 @@ const productos = [
         categoria: "bodys"
     },
     {
-        id: 11,
-        nombre: "Body Nike de Béisbol",
-        descripcion: "⚾ ¡Rookie del año! Body de manga corta en un azul rey brillante con el logotipo de Nike en el pecho combinado con una pelota de béisbol. Súper deportivo, original y de excelente calidad. ¡Los papás fanáticos del deporte lo van a amar!",
-        precio: "500 cup",
-        foto: "body-nike-beisbol.jpg",
-        tieneFoto: true,
-        categoria: "bodys"
-    },
-    {
         id: 12,
         nombre: "Body de ballenas azules",
         descripcion: "🐳 Marea de ternura. Body de manga corta en color crema con un precioso estampado de ballenitas y pececitos en tonos azules. Tiene un pequeño bolsillo en el pecho. Algodón fresco y súper suave, perfecto para los días soleados.",
@@ -568,15 +559,6 @@ const productos = [
         descripcion: "👞 Elegancia para eventos especiales. Zapatitos negros de vestir en charol (brillantes) con agujetas. Son súper clásicos y perfectos para bodas, eventos o salidas formales. Lo verde en la foto es un reflejo, son nuevos, perfectos para dar sus primeros pasos con estilo.",
         precio: "5000 cup",
         foto: "zapatos-negros-vestir.jpg",
-        tieneFoto: true,
-        categoria: "calzado"
-    },
-    {
-        id: 65,
-        nombre: "Tenis de Mickey Mouse #1(0-6 meses)",
-        descripcion: "🐭 ¡Los favoritos de Disney! Preciosos zapatitos tipo tenis blancos con detalles en azul mezclilla. Tienen la carita de Mickey Mouse en el velcro y agujetas decorativas. La punta es blanca con perforaciones de aire (súper frescos). ¡Ideales para el uso diario y muy fáciles de poner gracias a su doble cierre!",
-        precio: "800 cup",
-        foto: "tenis-mickey.jpg",
         tieneFoto: true,
         categoria: "calzado"
     },
